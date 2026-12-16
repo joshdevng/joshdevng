@@ -1,16 +1,18 @@
-## Hi there 👋
+# Okeya Joshua (Josh Dev) — Web Developer
 
-<!--
-**joshdevng/joshdevng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Web developer based in Akure, Nigeria, available to work with clients worldwide.
 
-Here are some ideas to get you started:
+I build small business websites and landing pages, starting from $299.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Skills
+
+React, JavaScript, HTML, CSS, Node, Firebase, Shopify, WordPress
+
+## Links
+
+- Portfolio: https://joshdev-portfolio.vercel.app
+- Username Chat: https://chatly-enhanced-1.vercel.app
+
+## Location and availability
+
+Based in Akure, Nigeria. Available worldwide.
